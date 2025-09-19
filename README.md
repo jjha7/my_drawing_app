@@ -1,6 +1,19 @@
 # my_drawing_app
 
 A new Flutter project.
+# Emoji Drawing App 🎨
+
+A simple Flutter app that lets you draw fun emoji faces:
+- 😀 Smiley Face
+- ❤️ Heart
+- 🎉 Party Face
+
+## How to Run
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/jjha7/my_drawing_app.git
+   cd my_drawing_app
+
 
 ## Getting Started
 
